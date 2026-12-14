@@ -1,11 +1,10 @@
 # Tugas Pemrograman Perangkat Bergerak: Aplikasi CRUD Mahasiswa
 
 **Mata Kuliah:** Pemrograman Perangkat Bergerak  
-**Program Studi:** Teknik Informatika / Sistem Informasi  
+**Program Studi:** Sistem Informasi  
 **Identitas Mahasiswa:**
-- **Nama:** [NAMA_MAHASISWA]
-- **NIM:** [NIM_MAHASISWA]
-- **Kelas:** [KELAS_MAHASISWA]
+- **Nama:** AMELIA PUTRI RAHAYU
+- **NIM:** 2410080004
 
 ---
 
